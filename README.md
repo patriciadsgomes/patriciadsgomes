@@ -47,7 +47,8 @@
 
 🔹 https://github.com/patriciadsgomes/ppp_local_business_api
 🔹 https://github.com/patriciadsgomes/aluguel-apartamentos
-🔹 https://github.com/patgomdatos/automation-program/tree/master/src/test
+🔹 https://github.com/patgomdatos/automation-program
+🔹 https://github.com/patgomdatos/api-automation-restassured
 
 ---
 ### 🧠 Quote that inspires me (Frase que me inspira)
