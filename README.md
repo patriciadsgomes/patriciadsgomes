@@ -45,8 +45,8 @@
 
 ### 📦 Featured Projects
 
-🔹 https://github.com/patgomdatos/pgats-02-api/tree/main/test/desafio3
-🔹 https://github.com/patgomdatos/api-automation-restassured/blob/master/src/test/java/tests/BookingTest.java
+🔹 https://github.com/patriciadsgomes/ppp_local_business_api
+🔹 https://github.com/patriciadsgomes/aluguel-apartamentos
 🔹 https://github.com/patgomdatos/automation-program/tree/master/src/test
 
 ---
